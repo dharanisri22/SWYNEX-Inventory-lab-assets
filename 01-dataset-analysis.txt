@@ -1,0 +1,35 @@
+FIRST 5 RECORDS
+     event_id   asset       service severity            event_type decision
+0  EVENT-0001  LAB-02  Installation      low         access_denied    allow
+1  EVENT-0002  LAB-02  Installation      low         access_denied     deny
+2  EVENT-0003  LAB-01  Consultation     high  configuration_change     deny
+3  EVENT-0004  LAB-02  Consultation     high                 login    allow
+4  EVENT-0005  LAB-03        Repair     high                 login     deny
+
+DATASET SHAPE
+(24, 6)
+
+COLUMN NAMES
+['event_id', 'asset', 'service', 'severity', 'event_type', 'decision']
+
+DATASET INFORMATION
+<class 'pandas.core.frame.DataFrame'>
+RangeIndex: 24 entries, 0 to 23
+Data columns (total 6 columns):
+ #   Column      Non-Null Count  Dtype 
+---  ------      --------------  ----- 
+ 0   event_id    24 non-null     object
+ 1   asset       24 non-null     object
+ 2   service     24 non-null     object
+ 3   severity    24 non-null     object
+ 4   event_type  24 non-null     object
+ 5   decision    24 non-null     object
+dtypes: object(6)
+memory usage: 1.3+ KB
+
+UNIQUE ASSETS
+LAB-02
+LAB-01
+LAB-03
+
+TOTAL UNIQUE ASSETS: 3
